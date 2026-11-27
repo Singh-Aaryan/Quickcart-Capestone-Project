@@ -1,0 +1,143 @@
+/* =========================
+   GLOBAL DARK MODE
+========================= */
+
+body.dark {
+  background: #101714;
+  color: #f1f5f3;
+}
+
+/* Home */
+body.dark .home {
+  background: #101714;
+}
+
+body.dark .product-section {
+  background: #101714;
+}
+
+/* Section heading */
+body.dark .section-header h2 {
+  color: #f1f5f3;
+}
+
+body.dark .section-header p {
+  color: #9aa7a1;
+}
+
+body.dark .section-tag {
+  background: #123c2b;
+  color: #45c98b;
+}
+
+/* Sort */
+body.dark .sort-box {
+  background: #18211d;
+  border-color: #29352f;
+  box-shadow: none;
+}
+
+body.dark .sort-box span {
+  color: #aeb8b3;
+}
+
+body.dark .sort-box select {
+  background: #222d27;
+  color: #f1f5f3;
+}
+
+/* Categories */
+body.dark .category-btn {
+  background: #18211d;
+  border-color: #2b3831;
+  color: #b9c3be;
+  box-shadow: none;
+}
+
+body.dark .category-btn:hover {
+  background: #1b4935;
+  color: #52d195;
+  border-color: #357653;
+}
+
+body.dark .category-btn.active {
+  background: #1ba672;
+  color: white;
+  border-color: #1ba672;
+}
+
+/* Product cards */
+body.dark .card {
+  background: #18211d;
+  border-color: #29352f;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+body.dark .card:hover {
+  border-color: #355443;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+body.dark .card img {
+  background: #202a25;
+}
+
+body.dark .product-name,
+body.dark .card h3 {
+  color: #f1f5f3;
+}
+
+body.dark .reviews {
+  color: #9ca8a2;
+}
+
+body.dark .delivery {
+  color: #45c98b;
+}
+
+body.dark .price {
+  color: #f1f5f3;
+}
+
+/* Wishlist */
+body.dark .wish-btn {
+  background: #222c27;
+  color: white;
+}
+
+body.dark .wish-btn:hover {
+  background: #3a292b;
+}
+
+/* Loading */
+body.dark .loading-box h3 {
+  color: #f1f5f3;
+}
+
+body.dark .loading-box p {
+  color: #9aa7a1;
+}
+
+/* Empty products */
+body.dark .empty-products h2 {
+  color: #f1f5f3;
+}
+
+body.dark .empty-products p {
+  color: #9aa7a1;
+}
+
+body.dark .empty-icon {
+  background: #17382a;
+}
+
+/* Inputs */
+body.dark input,
+body.dark select,
+body.dark textarea {
+  color: #f1f5f3;
+}
+
+body.dark input::placeholder {
+  color: #89958f;
+}

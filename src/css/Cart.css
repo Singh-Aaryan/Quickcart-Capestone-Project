@@ -1,0 +1,13 @@
+.checkout-btn {
+  background: green;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.checkout-btn:hover {
+  transform: scale(1.05);
+}

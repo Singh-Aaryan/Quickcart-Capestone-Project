@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+body{
+  transition:0.3s;
+  background:#ffffff;
+  color:#000;
+}
+
+body.dark{
+  background:#121212;
+  color:white;
+}
+
+body.dark .card{
+  background:#1e1e1e;
+  color:white;
+  border:1px solid #333;
+}
+
+body.dark .navbar{
+  background:#181818;
+}
+
+body.dark input{
+  background:#2a2a2a;
+  color:white;
+  border:1px solid #555;
+}
+
+body.dark select{
+  background:#2a2a2a;
+  color:white;
+}
+
+body.dark button{
+  transition:0.3s;
+}
